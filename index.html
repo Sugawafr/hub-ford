@@ -14,7 +14,7 @@
     <main>
       <header>
         <div class="brand"><span>F</span><strong>Ford</strong> Atelier</div>
-        <p>Portail personnel</p>
+        <div class="header-actions"><button id="add-site-button" type="button">+ Ajouter un site</button><p>Portail personnel</p></div>
       </header>
 
       <section class="intro">
@@ -89,6 +89,19 @@
         </a>
       </section>
     </main>
+    <dialog id="site-dialog" aria-labelledby="site-dialog-title">
+      <form id="site-form">
+        <div class="dialog-heading"><div><p class="eyebrow">Gestion du hub</p><h2 id="site-dialog-title">Ajouter un site</h2></div><button class="close-dialog" type="button" aria-label="Fermer">×</button></div>
+        <label>Nom du site<input id="site-name" required placeholder="Ex. Documentation Ford" /></label>
+        <label>Lien du site<input id="site-url" type="url" required placeholder="https://..." /></label>
+        <label>Catégorie<input id="site-category" placeholder="Ex. Atelier" /></label>
+        <label>Description<textarea id="site-description" required placeholder="Expliquez à quoi sert ce site."></textarea></label>
+        <label>Code administrateur<input id="site-code" type="password" required autocomplete="current-password" /></label>
+        <p id="site-error" role="alert"></p>
+        <div class="form-actions"><button class="cancel-dialog" type="button">Annuler</button><button type="submit">Ajouter au hub</button></div>
+      </form>
+    </dialog>
     <footer>Ford Atelier · Anthony</footer>
+    <script src="app.js"></script>
   </body>
 </html>
